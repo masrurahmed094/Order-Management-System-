@@ -1,0 +1,12 @@
+# Gradle build files and caches
+OrderManagementFrontend/gradle/caches/
+OrderManagementFrontend/.gradle/
+OrderManagementFrontend/build/
+
+# IDE files
+.idea/
+*.iml
+*.iws
+
+# Microsoft Office temporary files
+~$*.docx

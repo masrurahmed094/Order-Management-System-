@@ -1,12 +1,37 @@
-# Gradle build files and caches
-OrderManagementFrontend/gradle/caches/
-OrderManagementFrontend/.gradle/
-OrderManagementFrontend/build/
+# Gradle
+.gradle/
+build/
 
-# IDE files
+# Android Studio
 .idea/
+.DS_Store
+local.properties
+
+# Build-related directories
+**/build/
+**/target/
+**/out/
+
+# Gradle Wrapper
+**/gradle/wrapper/dists/
+
+# IDE specific files
 *.iml
 *.iws
 
-# Microsoft Office temporary files
+# Annotation processing
+*.class
+bin/
+
+# Temporary and backup files
+*~
+*.bak
+*.swp
 ~$*.docx
+
+# Log files
+*.log
+
+# Mobile-specific
+app/src/androidTest/
+app/src/test/
